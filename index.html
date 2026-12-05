@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotel Priya Family Garden - Real Photos</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#fff8f0}
+header{background:#111;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;position:sticky;top:0;z-index:99}
+header b{color:#ffb400}
+header a{background:#25D366;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-size:13px}
+.hero{background:url('9.jpg.jpeg') center/cover;height:400px;display:flex;align-items:end}
+.hero-box{background:linear-gradient(transparent,rgba(0,0,0,.9));color:#fff;padding:20px;width:100%}
+.badge{background:#ffb400;color:#000;padding:4px 10px;border-radius:20px;font-size:13px;font-weight:bold}
+.btn{background:#25D366;color:#fff;padding:12px 20px;border-radius:25px;display:inline-block;text-decoration:none;font-weight:bold;margin-top:10px}
+.btn2{background:#fff;color:#000;padding:12px 20px;border-radius:25px;display:inline-block;text-decoration:none;font-weight:bold;margin-left:8px}
+.sec{padding:16px}
+.sec h2{font-size:21px;margin-bottom:10px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;white-space:nowrap}
+.tabs button{border:1px solid #ddd;background:#fff;padding:9px 16px;border-radius:20px;font-weight:bold}
+.tabs button.active{background:#111;color:#fff}
+.item{background:#fff;padding:13px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+.item b{font-size:15px}
+.item span{font-size:12px;color:#777}
+.item .p{color:#e65100;font-weight:bold}
+.item button{background:#111;color:#fff;border:none;padding:7px 12px;border-radius:20px;margin-left:8px}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border-radius:14px;overflow:hidden}
+.card img{width:100%;height:130px;object-fit:cover}
+.card div{padding:10px}
+.form{background:#fff;padding:16px;border-radius:16px}
+.form input,.form select{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+.form button{background:#25D366;color:#fff;border:none;padding:14px;width:100%;border-radius:12px;font-weight:bold}
+.gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
+.gallery img{width:100%;height:110px;object-fit:cover;border-radius:8px}
+.footer{background:#111;color:#fff;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+
+<header><b>PRIYA FAMILY GARDEN</b><a href="#book">Book Table</a></header>
+
+<div class="hero"><div class="hero-box">
+<span class="badge">⭐ 4.4 | 122 Reviews</span>
+<h1>Hotel Priya Family Garden</h1>
+<p>Real Menu | Tandoor | Biryani | Family Garden</p>
+<p>Open - Closes 11 PM | ₹200-400</p>
+<a class="btn" href="#menu">View Menu ↓</a>
+<a class="btn2" href="https://www.google.com/maps/search/?api=1&query=Hotel+Priya+Family+Garden">📍 Directions</a>
+</div></div>
+
+<div class="sec" id="menu">
+<h2>🍽️ Digital Menu - Khara Menu</h2>
+<div class="tabs">
+<button class="active" onclick="show('soup',this)">Soup</button>
+<button onclick="show('veg',this)">Starter Veg</button>
+<button onclick="show('tandoor',this)">Tandoori</button>
+<button onclick="show('nonveg',this)">Starter Nonveg</button>
+<button onclick="show('main',this)">Main Course</button>
+</div>
+
+<div id="soup" class="cat">
+<div class="item"><div><b>Tomato Soup</b><br><span>Veg | Hot</span></div><div><span class="p">₹80</span><button onclick="add('Tomato Soup')">Add +</button></div></div>
+<div class="item"><div><b>Veg Manchow Soup</b><br><span>Veg | Spicy</span></div><div><span class="p">₹100</span><button onclick="add('Veg Manchow Soup')">Add +</button></div></div>
+<div class="item"><div><b>Sweet Corn Soup</b><br><span>Veg</span></div><div><span class="p">₹100</span><button onclick="add('Sweet Corn Soup')">Add +</button></div></div>
+<div class="item"><div><b>Chicken Sweet Corn Soup</b><br><span>Nonveg</span></div><div><span class="p">₹150</span><button onclick="add('Chicken Sweet Corn Soup')">Add +</button></div></div>
+</div>
+
+<div id="veg" class="cat" style="display:none">
+<div class="item"><div><b>Veg Manchurian</b><br><span>Chinese</span></div><div><span class="p">₹160</span><button onclick="add('Veg Manchurian')">Add +</button></div></div>
+<div class="item"><div><b>Paneer Chilli</b><br><span>Spicy</span></div><div><span class="p">₹180</span><button onclick="add('Paneer Chilli')">Add +</button></div></div>
+<div class="item"><div><b>Paneer 65</b><br><span>South Style</span></div><div><span class="p">₹180</span><button onclick="add('Paneer 65')">Add +</button></div></div>
+</div>
+
+<div id="tandoor" class="cat" style="display:none">
+<div class="item"><div><b>Paneer Tikka</b><br><span>Tandoor | Famous</span></div><div><span class="p">₹220</span><button onclick="add('Paneer Tikka')">Add +</button></div></div>
+<div class="item"><div><b>Paneer Afghani</b><br><span>Creamy</span></div><div><span class="p">₹250</span><button onclick="add('Paneer Afghani')">Add +</button></div></div>
+<div class="item"><div><b>Paneer Angara</b><br><span>Spicy</span></div><div><span class="p">₹260</span><button onclick="add('Paneer Angara')">Add +</button></div></div>
+<div class="item"><div><b>Tandoori Platter</b><br><span>Family</span></div><div><span class="p">₹499</span><button onclick="add('Tandoori Platter')">Add +</button></div></div>
+</div>
+
+<div id="nonveg" class="cat" style="display:none">
+<div class="item"><div><b>Chicken 65 (Red)</b><br><span>Spicy</span></div><div><span class="p">₹210</span><button onclick="add('Chicken 65')">Add +</button></div></div>
+<div class="item"><div><b>Chicken Lollypop (4)</b><br><span>Crispy</span></div><div><span class="p">₹260</span><button onclick="add('Chicken Lollypop')">Add +</button></div></div>
+<div class="item"><div><b>Chicken Tikka</b><br><span>Tandoor</span></div><div><span class="p">₹299</span><button onclick="add('Chicken Tikka')">Add +</button></div></div>
+<div class="item"><div><b>Chicken Kebab Platter</b><br><span>Family</span></div><div><span class="p">₹749</span><button onclick="add('Chicken Kebab Platter')">Add +</button></div></div>
+</div>
+
+<div id="main" class="cat" style="display:none">
+<div class="item"><div><b>Mutton Dum Biryani</b><br><span>Signature</span></div><div><span class="p">₹350</span><button onclick="add('Mutton Dum Biryani')">Add +</button></div></div>
+<div class="item"><div><b>Paneer Muskan</b><br><span>Creamy</span></div><div><span class="p">₹220</span><button onclick="add('Paneer Muskan')">Add +</button></div></div>
+<div class="item"><div><b>Veg Platter</b><br><span>Sharing</span></div><div><span class="p">₹299</span><button onclick="add('Veg Platter')">Add +</button></div></div>
+</div>
+</div>
+
+<div class="sec">
+<h2>📸 Food Gallery - Tujhe Khare Photo</h2>
+<div class="menu-grid">
+<div class="card"><img src="1.jpg.jpeg"><div><b>Paneer Tikka</b><p>₹220 - Tandoor</p></div></div>
+<div class="card"><img src="2.jpg.jpeg"><div><b>Veg Kebab Platter</b><p>₹299</p></div></div>
+<div class="card"><img src="4.jpg.jpeg"><div><b>Full Fish Tandoori</b><p>₹450 - Premium</p></div></div>
+<div class="card"><img src="5.jpg.jpeg"><div><b>Special Dosa</b><p>₹150</p></div></div>
+<div class="card"><img src="6.jpg.jpeg"><div><b>Star Paratha</b><p>₹180</p></div></div>
+<div class="card"><img src="7.jpg.jpeg"><div><b>Chinese Combo</b><p>₹280</p></div></div>
+</div>
+</div>
+
+<div class="sec" id="book">
+<h2>📅 Table Reservation</h2>
+<div class="form">
+<input type="text" id="name" placeholder="Tumcha Nav">
+<input type="tel" id="phone" placeholder="Mobile Number">
+<select id="persons"><option>2 Persons</option><option>4 Persons</option><option>6 Persons</option><option>Family 8+ Persons</option></select>
+<input type="date" id="date"><input type="time" id="time">
+<button onclick="book()">WhatsApp Var Book Kara →</button>
+</div>
+</div>
+
+<div class="sec">
+<h2>📍 Location & Hours</h2>
+<iframe src="https://www.google.com/maps?q=Hotel+Priya+Family+Garden&output=embed" width="100%" height="220" style="border:0;border-radius:14px" loading="lazy"></iframe>
+<p style="margin-top:10px">Mon - Sun : 11 AM - 11 PM | ⭐ 4.4 (122)</p>
+</div>
+
+<div class="footer"><h3>HOTEL PRIYA FAMILY GARDEN</h3><p>Made by Amol Kadam</p></div>
+
+<script>
+function show(id,btn){document.querySelectorAll('.cat').forEach(c=>c.style.display='none');document.getElementById(id).style.display='block';document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');}
+function add(item){window.open("https://wa.me/919999999999?text="+encodeURIComponent("Hi Priya, Mala Order Karaycha Aahe: "+item));}
+function book(){let n=document.getElementById('name').value;let p=document.getElementById('phone').value;let per=document.getElementById('persons').value;let d=document.getElementById('date').value;let t=document.getElementById('time').value;if(n==""){alert("Nav Taka!");return;}window.open("https://wa.me/919999999999?text="+encodeURIComponent("Hi Priya! Table Booking: Name: "+n+" Phone: "+p+" Persons: "+per+" Date: "+d+" Time: "+t));}
+</script>
+</body>
+</html>
